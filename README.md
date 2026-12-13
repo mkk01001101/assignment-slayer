@@ -131,3 +131,11 @@ src/
 - **Sprites, monsters, bosses and treasure:** [guanovich](https://github.com/guanovich)
 - **Weapon art:** me
 - Characters are based on me and two of my friends.
+
+## License
+
+**All rights reserved.** You're welcome to download, play and tinker with the code for your own personal, non-commercial use. You may not publish, distribute or share this game or any modified version of it.
+
+The artwork (sprites, monsters, bosses and treasure) is © guanovich, all rights reserved, and may not be used, copied or reused in any way outside of playing this game.
+
+See [LICENSE](LICENSE) for the full terms.
